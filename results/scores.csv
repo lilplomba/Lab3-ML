@@ -1,0 +1,31 @@
+model,mode,H,MAE,MSE,r,parameters,settings
+Simple,raw,1,2.510751024841012,6.531718758882201,0.15197395820637422,0,['d']
+Linear,raw,1,0.5824118252980541,0.4349684909665216,0.10730097643977896,0,"['a', 'b', 'c', 'd', 'e']"
+Curve,raw,1,1.162305344508962,1.4424457043730228,0.09747946640215133,0,linear + e²
+KNN,raw,1,0.6805361778961074,0.48092916427954974,-0.1888450253268901,0,"{'algorithm': 'auto', 'leaf_size': 30, 'metric': 'minkowski', 'metric_params': None, 'n_jobs': None, 'n_neighbors': 3, 'p': 2, 'weights': 'distance'}"
+SVR,raw,1,0.1461951423009685,0.030680678630516715,-0.0068807605952500555,0,"{'C': 100, 'cache_size': 200, 'coef0': 0.0, 'degree': 3, 'epsilon': 0.15, 'gamma': 'scale', 'kernel': 'rbf', 'max_iter': -1, 'shrinking': True, 'tol': 0.001, 'verbose': False}"
+Tree,raw,1,0.5049172466087066,0.2712966335265725,,0,"{'ccp_alpha': 0.0, 'criterion': 'squared_error', 'max_depth': 6, 'max_features': None, 'max_leaf_nodes': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 2, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'random_state': 42, 'splitter': 'best'}"
+Forest,raw,1,0.6056930959620398,0.383347836679815,-0.05633733066201923,0,"{'bootstrap': True, 'ccp_alpha': 0.0, 'criterion': 'squared_error', 'max_depth': None, 'max_features': 0.6, 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 50, 'n_jobs': None, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}"
+Bagging,raw,1,0.5557427772754094,0.32522464900922643,-0.02026794555722862,0,"{'bootstrap': True, 'bootstrap_features': False, 'estimator': None, 'max_features': 1.0, 'max_samples': 1.0, 'n_estimators': 30, 'n_jobs': None, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}"
+Boost,raw,1,0.496860840910297,0.2646315606716499,-0.08437222519207048,0,"{'alpha': 0.9, 'ccp_alpha': 0.0, 'criterion': 'friedman_mse', 'init': None, 'learning_rate': 0.15, 'loss': 'squared_error', 'max_depth': 4, 'max_features': None, 'max_leaf_nodes': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'n_estimators': 150, 'n_iter_no_change': None, 'random_state': 42, 'subsample': 1.0, 'tol': 0.0001, 'validation_fraction': 0.1, 'verbose': 0, 'warm_start': False}"
+Single,raw,1,0.21870983284110557,0.07280855602417123,0.1309852914715883,6,"('Identity', 'AdamW', 0.008, 'SmoothL1Loss', 94)"
+MLP,raw,1,0.17536571752564925,0.0461376905752289,0.155880238010118,737,"((32, 16), 'Adam', 0.015, 'MSELoss', 28)"
+Deep,raw,1,0.2556276767869653,0.09563716554108342,0.10812411188762851,663,"(16, 'Adam', 0.015, 'MSELoss', 27)"
+Simple,std,1,2.510751024841014,6.531718758882215,0.15197395820637397,0,['d']
+Linear,std,1,0.5824118252980329,0.4349684909664962,0.10730097643977869,0,"['a', 'b', 'c', 'd', 'e']"
+Curve,std,1,1.1623058351576967,1.442446837786937,0.09747945592626363,0,linear + e²
+KNN,std,1,0.680808086678655,0.48155758327714115,-0.13677251171046964,0,"{'algorithm': 'auto', 'leaf_size': 30, 'metric': 'minkowski', 'metric_params': None, 'n_jobs': None, 'n_neighbors': 3, 'p': 2, 'weights': 'distance'}"
+SVR,std,1,0.9460685004978486,0.9691787207291956,0.1034617050191438,0,"{'C': 10, 'cache_size': 200, 'coef0': 0.0, 'degree': 3, 'epsilon': 0.03, 'gamma': 'scale', 'kernel': 'rbf', 'max_iter': -1, 'shrinking': True, 'tol': 0.001, 'verbose': False}"
+Tree,std,1,0.5049172466087047,0.27129663352657063,,0,"{'ccp_alpha': 0.0, 'criterion': 'squared_error', 'max_depth': 6, 'max_features': None, 'max_leaf_nodes': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 2, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'random_state': 42, 'splitter': 'best'}"
+Forest,std,1,0.568927463452312,0.34015223362925306,-0.04645356936048585,0,"{'bootstrap': True, 'ccp_alpha': 0.0, 'criterion': 'squared_error', 'max_depth': None, 'max_features': 0.6, 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 50, 'n_jobs': None, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}"
+Bagging,std,1,0.5809235111822422,0.35404409069228326,-0.11009712892448743,0,"{'bootstrap': True, 'bootstrap_features': False, 'estimator': None, 'max_features': 1.0, 'max_samples': 1.0, 'n_estimators': 30, 'n_jobs': None, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}"
+Boost,std,1,0.4968608409102967,0.26463156067164956,-0.0843722251920678,0,"{'alpha': 0.9, 'ccp_alpha': 0.0, 'criterion': 'friedman_mse', 'init': None, 'learning_rate': 0.15, 'loss': 'squared_error', 'max_depth': 4, 'max_features': None, 'max_leaf_nodes': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'n_estimators': 150, 'n_iter_no_change': None, 'random_state': 42, 'subsample': 1.0, 'tol': 0.0001, 'validation_fraction': 0.1, 'verbose': 0, 'warm_start': False}"
+Single,std,1,0.2558183653273749,0.0947908884827712,0.16649151809443366,6,"('Identity', 'AdamW', 0.008, 'SmoothL1Loss', 9)"
+MLP,std,1,0.3782592466495791,0.18396398602672354,-0.008504740224164645,737,"((32, 16), 'AdamW', 0.008, 'SmoothL1Loss', 24)"
+Deep,std,1,0.12034342183247451,0.021514193489780575,0.097779464057722,2343,"(32, 'AdamW', 0.008, 'SmoothL1Loss', 65)"
+Single,raw,7,0.6417132403010328,0.7704804404684966,0.004880367709705818,42,"('Identity', 'AdamW', 0.008, 'SmoothL1Loss', 121)"
+MLP,raw,7,0.4030466789404252,0.22830428826700275,-0.046339638121274576,319,"((24,), 'Adam', 0.015, 'MSELoss', 61)"
+Deep,raw,7,0.746976177684754,0.7700340796771877,-0.01601315352224914,2577,"(32, 'AdamW', 0.008, 'SmoothL1Loss', 19)"
+Single,std,7,1.9322975756589094,5.467200368109817,-0.0026013693213402856,42,"('Identity', 'AdamW', 0.008, 'SmoothL1Loss', 50)"
+MLP,std,7,1.3171442715199813,1.8674005883892657,-0.0656927284522772,319,"((24,), 'Adam', 0.015, 'MSELoss', 52)"
+Deep,std,7,0.4341492624231106,0.2514311084635756,-0.011156129839219705,801,"(16, 'Adam', 0.015, 'MSELoss', 228)"
